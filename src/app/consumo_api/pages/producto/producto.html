@@ -1,0 +1,50 @@
+<div class="p-6 text-center ">
+  <h2 class="text-2xl font-bold text-gray-800 mb-4">Lista de productos</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    <div class="bg-white rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="{{ productos[0].imagen }}" alt="{{ productos[0].nombre }}" class="w-full h-48 object-contain p-4" />
+      <div class="px-4 pb-4 rounded-b-4xl">
+        <h3 class="text-lg font-semibold text-gray-700 bg-blue-300">{{ productos[0].nombre }}</h3>
+        <div class="bg-emerald-500"><span class="text-blue-700 font-bold ">S/ {{ productos[0].precio }}</span></div>
+      </div>
+      <div>
+        <button><img src="{{ botones[0].imagen }}" alt="{{ botones[0].nombre }}"
+            class="w-10 rounded-lg  bg-green-500 p-1 border-r-amber-100" />
+        </button>
+        <button><img src="{{ botones[1].imagen }}" alt="{{ botones[1].nombre }}"
+            class="w-13 p-1 border-r-amber-100" /></button>
+      </div>
+    </div>
+
+
+    <div class="bg-white rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="{{ productos[1].imagen }}" alt="{{ productos[1].nombre }}" class="w-full h-48 object-contain p-4" />
+      <div class="px-4 pb-4 ">
+        <h3 class="text-lg font-semibold text-gray-700 bg-blue-300 w-full">{{ productos[1].nombre }}</h3>
+        <div class="bg-emerald-500"><span class="text-blue-700  font-bold">S/ {{ productos[1].precio }}</span>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="{{ productos[2].imagen }}" alt="{{ productos[2].nombre }}" class="w-full h-48 object-contain p-4" />
+      <div class="px-4 pb-4">
+        <h3 class="text-lg font-semibold text-gray-700 bg-blue-300">{{ productos[2].nombre }}</h3>
+        <div class="bg-emerald-500"><span class="text-blue-700 font-bold ">S/ {{ productos[2].precio }}</span></div>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="{{ productos[3].imagen }}" alt="{{ productos[3].nombre }}" class="w-full h-48 object-contain p-4" />
+      <div class="px-4 pb-4 ">
+        <h3 class="text-lg font-semibold text-gray-700 bg-blue-300">{{ productos[3].nombre }}</h3>
+        <div class="bg-emerald-500"><span class="text-blue-700 font-bold ">S/ {{ productos[3].precio }}</span></div>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow hover:scale-105 transition-transform">
+      <img src="{{ productos[4].imagen }}" alt="{{ productos[4].nombre }}" class="w-full h-48 object-contain p-4" />
+      <div class="px-4 pb-4">
+        <h3 class="text-lg font-semibold text-gray-700 bg-blue-300">{{ productos[4].nombre }}</h3>
+        <div class="bg-emerald-500"><span class="text-blue-700 font-bold ">S/ {{ productos[4].precio }}</span></div>
+      </div>
+    </div>
+  </div>
+</div>
